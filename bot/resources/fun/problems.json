@@ -1,0 +1,563 @@
+[
+    {
+        "id": "challenge_1",
+        "title": "Factorial of a Number",
+        "prompt": "Write a Python function that takes an integer n and returns the factorial of that number. A factorial is the product of all positive integers less than or equal to n. For example, factorial of 5 is 5 * 4 * 3 * 2 * 1 = 120. The function should be named `factorial`.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "5",
+                "expected_output": "120"
+            },
+            {
+                "input": "0",
+                "expected_output": "1"
+            },
+            {
+                "input": "7",
+                "expected_output": "5040"
+            }
+        ]
+    },
+    {
+        "id": "challenge_2",
+        "title": "Check for Palindrome",
+        "prompt": "Create a function `is_palindrome` that takes a string and returns `True` if it's a palindrome (reads the same forwards and backwards, ignoring case and spaces) and `False` otherwise.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "A man a plan a canal Panama",
+                "expected_output": "True"
+            },
+            {
+                "input": "Hello",
+                "expected_output": "False"
+            },
+            {
+                "input": "racecar",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_3",
+        "title": "Left Triangle Star Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a left-aligned triangle of asterisks (*) with n rows. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "*\n**\n***"
+            },
+            {
+                "input": "5",
+                "expected_output": "*\n**\n***\n****\n*****"
+            }
+        ]
+    },
+    {
+        "id": "challenge_4",
+        "title": "Sum of Digits",
+        "prompt": "Write a function `sum_digits` that takes a positive integer and returns the sum of its digits. For example, the sum of digits of 123 is 1+2+3=6.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "12345",
+                "expected_output": "15"
+            },
+            {
+                "input": "99",
+                "expected_output": "18"
+            },
+            {
+                "input": "0",
+                "expected_output": "0"
+            }
+        ]
+    },
+    {
+        "id": "challenge_5",
+        "title": "Check for Prime Number",
+        "prompt": "Create a function `is_prime` that takes a positive integer n and returns `True` if the number is prime and `False` otherwise. A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "7",
+                "expected_output": "True"
+            },
+            {
+                "input": "10",
+                "expected_output": "False"
+            },
+            {
+                "input": "2",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_6",
+        "title": "Star Pyramid Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a pyramid of asterisks (*) with n rows. The output should be a single string with newlines.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "  *\n ***\n*****"
+            },
+            {
+                "input": "4",
+                "expected_output": "   *\n  ***\n *****\n*******"
+            }
+        ]
+    },
+    {
+        "id": "challenge_7",
+        "title": "FizzBuzz",
+        "prompt": "Write a program that prints numbers from 1 to 100. For multiples of 3, print 'Fizz' instead of the number. For multiples of 5, print 'Buzz'. For numbers that are multiples of both 3 and 5, print 'FizzBuzz'. The function should be named `fizzbuzz` and should return the string.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "Fizz"
+            },
+            {
+                "input": "5",
+                "expected_output": "Buzz"
+            },
+            {
+                "input": "15",
+                "expected_output": "FizzBuzz"
+            },
+            {
+                "input": "7",
+                "expected_output": "7"
+            }
+        ]
+    },
+    {
+        "id": "challenge_8",
+        "title": "Reverse a String",
+        "prompt": "Write a function `reverse_string` that takes a string and returns a new string with the characters in reverse order.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "hello",
+                "expected_output": "olleh"
+            },
+            {
+                "input": "Python",
+                "expected_output": "nohtyP"
+            },
+            {
+                "input": "a",
+                "expected_output": "a"
+            }
+        ]
+    },
+    {
+        "id": "challenge_9",
+        "title": "Number Pyramid Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a pyramid of numbers with n rows. Each row should contain numbers starting from 1. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "  1\n 1 2\n1 2 3"
+            },
+            {
+                "input": "4",
+                "expected_output": "   1\n  1 2\n 1 2 3\n1 2 3 4"
+            }
+        ]
+    },
+    {
+        "id": "challenge_10",
+        "title": "Count Vowels",
+        "prompt": "Write a function `count_vowels` that takes a string and returns the number of vowels (a, e, i, o, u, case-insensitive) in the string.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "Hello World",
+                "expected_output": "3"
+            },
+            {
+                "input": "aeiou",
+                "expected_output": "5"
+            },
+            {
+                "input": "rhythm",
+                "expected_output": "0"
+            }
+        ]
+    },
+    {
+        "id": "challenge_11",
+        "title": "Check for Leap Year",
+        "prompt": "Create a function `is_leap_year` that takes an integer year and returns `True` if it's a leap year and `False` otherwise. A leap year is divisible by 4, but not by 100, unless it is also divisible by 400.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "2000",
+                "expected_output": "True"
+            },
+            {
+                "input": "2023",
+                "expected_output": "False"
+            },
+            {
+                "input": "1900",
+                "expected_output": "False"
+            },
+            {
+                "input": "2024",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_12",
+        "title": "Inverted Number Triangle",
+        "prompt": "Write a Python script that takes an integer n and prints an inverted triangle of numbers. Each row should start from 1 and go up to the row length. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "1 2 3\n1 2\n1"
+            },
+            {
+                "input": "4",
+                "expected_output": "1 2 3 4\n1 2 3\n1 2\n1"
+            }
+        ]
+    },
+    {
+        "id": "challenge_13",
+        "title": "Square of Numbers",
+        "prompt": "Write a Python script that takes an integer n and prints a square of numbers with n rows and n columns. Each row should contain numbers from 1 to n. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "1 2 3\n1 2 3\n1 2 3"
+            },
+            {
+                "input": "4",
+                "expected_output": "1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4"
+            }
+        ]
+    },
+    {
+        "id": "challenge_14",
+        "title": "Find the First Non-Repeating Character",
+        "prompt": "Write a function `first_non_repeating_char` that takes a string and returns the first character that does not repeat anywhere in the string. Return `None` if all characters repeat.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "swiss",
+                "expected_output": "w"
+            },
+            {
+                "input": "aabbcc",
+                "expected_output": "None"
+            },
+            {
+                "input": "streSs",
+                "expected_output": "t"
+            }
+        ]
+    },
+    {
+        "id": "challenge_15",
+        "title": "Hollow Triangle Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a hollow triangle pattern of asterisks (*) with n rows. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected_output": "  *\n * *\n*****"
+            },
+            {
+                "input": "4",
+                "expected_output": "   *\n  * *\n *   *\n*******"
+            }
+        ]
+    },
+    {
+        "id": "challenge_16",
+        "title": "Check for Balanced Parentheses",
+        "prompt": "Create a function `is_balanced` that takes a string containing only parentheses `()`, curly braces `{}`, and square brackets `[]`. The function should return `True` if the brackets are balanced and `False` otherwise.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "()[]{}",
+                "expected_output": "True"
+            },
+            {
+                "input": "([)]",
+                "expected_output": "False"
+            },
+            {
+                "input": "{[()]}",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_17",
+        "title": "Check for Perfect Number",
+        "prompt": "A perfect number is a positive integer that is equal to the sum of its proper divisors (the positive divisors excluding the number itself). Write a function `is_perfect` that takes an integer and returns `True` if it's a perfect number and `False` otherwise.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "6",
+                "expected_output": "True"
+            },
+            {
+                "input": "28",
+                "expected_output": "True"
+            },
+            {
+                "input": "10",
+                "expected_output": "False"
+            }
+        ]
+    },
+    {
+        "id": "challenge_18",
+        "title": "Check for Armstrong Number",
+        "prompt": "An Armstrong number is a number that is equal to the sum of its own digits, each raised to the power of the number of digits. Write a function `is_armstrong` that takes an integer and returns `True` if it's an Armstrong number and `False` otherwise.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "153",
+                "expected_output": "True"
+            },
+            {
+                "input": "121",
+                "expected_output": "False"
+            },
+            {
+                "input": "370",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_19",
+        "title": "Check for Perfect Square",
+        "prompt": "Write a function `is_perfect_square` that takes a positive integer and returns `True` if it is a perfect square (i.e., the square of an integer), and `False` otherwise. Do not use built-in functions like `math.sqrt()`.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "25",
+                "expected_output": "True"
+            },
+            {
+                "input": "10",
+                "expected_output": "False"
+            },
+            {
+                "input": "1",
+                "expected_output": "True"
+            }
+        ]
+    },
+    {
+        "id": "challenge_20",
+        "title": "Alphanumeric Palindrome Check",
+        "prompt": "Write a function `is_alphanumeric_palindrome` that takes a string and returns `True` if it is a palindrome, considering only alphanumeric characters and ignoring cases. For example, 'A man, a plan, a canal: Panama' should be a palindrome.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "A man, a plan, a canal: Panama",
+                "expected_output": "True"
+            },
+            {
+                "input": "race a car",
+                "expected_output": "False"
+            },
+            {
+                "input": "No, it is open on one moon",
+                "expected_output": "False"
+            }
+        ]
+    },
+    {
+        "id": "challenge_21",
+        "title": "Roman to Integer Conversion",
+        "prompt": "Write a function `roman_to_int` that takes a Roman numeral string (I, V, X, L, C, D, M) and returns its integer equivalent. Assume the input is a valid Roman numeral within the range 1 to 3999.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "III",
+                "expected_output": "3"
+            },
+            {
+                "input": "LVIII",
+                "expected_output": "58"
+            },
+            {
+                "input": "MCMXCIV",
+                "expected_output": "1994"
+            }
+        ]
+    },
+    {
+        "id": "challenge_22",
+        "title": "Calculate Area of a Circle",
+        "prompt": "Write a function `circle_area` that takes the radius of a circle as a number and returns its area. Use the value of pi as 3.14159.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "5",
+                "expected_output": "78.53975"
+            },
+            {
+                "input": "10",
+                "expected_output": "314.159"
+            }
+        ]
+    },
+    {
+        "id": "challenge_23",
+        "title": "Right Triangle Star Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a right-aligned triangle of asterisks (*) with n rows. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "4",
+                "expected_output": "*\n**\n***\n****"
+            },
+            {
+                "input": "2",
+                "expected_output": "*\n**"
+            }
+        ]
+    },
+    {
+        "id": "challenge_24",
+        "title": "Inverted Right Triangle Star Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints an inverted right-aligned triangle of asterisks (*) with n rows. The output should be a single string with newlines.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "4",
+                "expected_output": "****\n***\n**\n*"
+            },
+            {
+                "input": "2",
+                "expected_output": "**\n*"
+            }
+        ]
+    },
+    {
+        "id": "challenge_25",
+        "title": "Hollow Square Star Pattern",
+        "prompt": "Write a Python script that takes an integer n and prints a hollow square of asterisks (*) with side length n. The output should be a single string with newlines.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "4",
+                "expected_output": "****\n* *\n* *\n****"
+            },
+            {
+                "input": "5",
+                "expected_output": "*****\n* *\n* *\n* *\n*****"
+            }
+        ]
+    },
+    {
+        "id": "challenge_26",
+        "title": "Diamond Star Pattern",
+        "prompt": "Write a Python script that takes an odd integer n and prints a diamond of asterisks (*) with height n. The output should be a single string with newlines. Assume n will always be odd.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "5",
+                "expected_output": "  *\n ***\n*****\n ***\n  *"
+            },
+            {
+                "input": "3",
+                "expected_output": " *\n***\n *"
+            }
+        ]
+    },
+    {
+        "id": "challenge_27",
+        "title": "Check if a String is a Pangram",
+        "prompt": "A pangram is a sentence that contains every letter of the alphabet at least once. Write a function `is_pangram` that takes a string and returns `True` if it is a pangram, ignoring case and punctuation, and `False` otherwise.",
+        "difficulty": "intermediate",
+        "test_cases": [
+            {
+                "input": "The quick brown fox jumps over the lazy dog",
+                "expected_output": "True"
+            },
+            {
+                "input": "This is not a pangram.",
+                "expected_output": "False"
+            }
+        ]
+    },
+    {
+        "id": "challenge_28",
+        "title": "Binary to Decimal Conversion",
+        "prompt": "Write a function `binary_to_decimal` that takes a binary string (containing only '0's and '1's) and returns its integer equivalent.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "101",
+                "expected_output": "5"
+            },
+            {
+                "input": "1111",
+                "expected_output": "15"
+            },
+            {
+                "input": "0",
+                "expected_output": "0"
+            }
+        ]
+    },
+    {
+        "id": "challenge_29",
+        "title": "Sum of Digits of a Number",
+        "prompt": "Write a function `sum_digits` that takes a positive integer and returns the sum of its digits.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "123",
+                "expected_output": "6"
+            },
+            {
+                "input": "999",
+                "expected_output": "27"
+            },
+            {
+                "input": "0",
+                "expected_output": "0"
+            }
+        ]
+    },
+    {
+        "id": "challenge_30",
+        "title": "Check if Number is a Palindrome",
+        "prompt": "Write a function `is_number_palindrome` that takes a positive integer and returns `True` if it is a palindrome and `False` otherwise. A number is a palindrome if it reads the same forwards and backwards.",
+        "difficulty": "basic",
+        "test_cases": [
+            {
+                "input": "121",
+                "expected_output": "True"
+            },
+            {
+                "input": "123",
+                "expected_output": "False"
+            },
+            {
+                "input": "1",
+                "expected_output": "True"
+            }
+        ]
+    }
+]
+
