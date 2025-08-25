@@ -56,7 +56,6 @@ class WordleGame(Cog):
 
         game = self.games[user_id]
         secret = game["word"]
-        game["tries"] += 1
         word = word.lower()
 
         if len(word) != 5:
@@ -70,6 +69,8 @@ class WordleGame(Cog):
             )
             del self.games[user_id]
             return
+        
+        game["tries"] += 1
 
         # Emoji feedback
         feedback = ""
