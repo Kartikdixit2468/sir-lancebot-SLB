@@ -1,32 +1,24 @@
 # bot/exts/fun/wordle.py
 
-import random
+from random import choice
 from pathlib import Path
 from discord.ext import commands
 from bot.bot import Bot
 from discord.ext.commands import Cog, Context
 
-def get_random_word():
-    """
-    Reads a file containing a list of words, filters for 5-letter words,
-    and returns a single random word from the list.
+# Reads a file containing a list of words, filters for 5-letter words.
+file_path = Path("bot/resources/fun/wordle_words.txt")
+if not file_path.exists():
+    raise FileNotFoundError(f"The file '{file_path}' was not found.")
 
-    Expects the file at 'bot/resources/fun/wordle_words.txt'.
-    """
-    file_path = Path("bot/resources/fun/wordle_words.txt")
-    if not file_path.exists():
-        raise FileNotFoundError(f"The file '{file_path}' was not found.")
+five_letter_words = [
+    line.strip().lower()
+    for line in file_path.read_text(encoding="utf8").splitlines()
+    if len(line.strip()) == 5
+]
 
-    five_letter_words = [
-        line.strip().lower()
-        for line in file_path.read_text(encoding="utf8").splitlines()
-        if len(line.strip()) == 5
-    ]
-
-    if not five_letter_words:
-        raise ValueError("No 5-letter words found in the provided file.")
-
-    return random.choice(five_letter_words)
+if not five_letter_words:
+    raise ValueError("No 5-letter words found in the provided file.")
 
 class WordleGame(Cog):
     """Play Wordle in Discord with a word file."""
@@ -39,7 +31,7 @@ class WordleGame(Cog):
     async def start_wordle(self, ctx: Context):
         """Start a new Wordle game."""
         
-        secret_word = get_random_word()
+        secret_word = choice(five_letter_words)
         self.games[ctx.author.id] = {"word": secret_word, "tries": 0}
         await ctx.send(
             f"{ctx.author.mention}, a new Wordle game has started! "
