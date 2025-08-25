@@ -9,6 +9,12 @@ from discord.ext.commands import Cog, Context
 
 class WordleGame(Cog):
     """Play Wordle in Discord with a word file."""
+    """
+    Play Wordle in Discord with a word file.
+    Note:
+        Game state is stored in memory and will be lost if the bot restarts.
+        Users' ongoing games will not persist across restarts.
+    """
 
     def __init__(self, bot: Bot):
         self.bot = bot
@@ -49,6 +55,10 @@ class WordleGame(Cog):
     @commands.command(name="guess")
     async def guess_word(self, ctx: Context, word: str):
         """Guess a word in the current Wordle game."""
+        if word is None:
+            await ctx.send("Please provide a 5-letter word to guess. Usage: `.guess <word>`")
+            return
+        
         user_id = ctx.author.id
         if user_id not in self.games:
             await ctx.send("You haven't started a game yet! Type `.wordle` to start.")
